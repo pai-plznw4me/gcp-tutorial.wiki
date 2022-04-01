@@ -18,6 +18,9 @@ API 가 있어야지만 computing resource 등 자동화된 다운로드, 변경
 그럼 API 을 프로젝트에 붙여 보자.
 
 
+reference : https://yurimkoo.github.io/python/2019/07/20/link-with-googlesheets-for-Python.html
+
+
 위 그림처럼 진행하면 2가지 Application 에 대한 API 을 프로젝트에 붙인걸 확인해 볼 수 있다. 
 
 그럼 이제 API 로 통신이 가능한지 확인해보자
