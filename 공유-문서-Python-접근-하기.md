@@ -35,4 +35,4 @@ Spread sheet 에 접근하는 메뉴얼은 아래 reference 을 참조하자.
 
 [google spread sheet official guide](https://docs.gspread.org/en/latest/user-guide.html)
 
-
+우리는 단순 Read 파트만 보면 됨으로 [여기](https://docs.gspread.org/en/latest/user-guide.html#getting-a-cell-value) 를 보자
