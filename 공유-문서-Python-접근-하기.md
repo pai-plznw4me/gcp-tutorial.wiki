@@ -21,7 +21,18 @@ API 가 있어야지만 computing resource 등 자동화된 다운로드, 변경
 
 그럼 이제 API 로 통신이 가능한지 확인해보자
 
-
-
 [reference](https://yurimkoo.github.io/python/2019/07/20/link-with-googlesheets-for-Python.html)
 [reference](https://betterprogramming.pub/how-to-enable-pythons-access-to-google-sheets-e4264cdb545b)
+
+위 단계까지 진행 되었다면 Json 이 있을것이다. 
+
+Json 내 로그인 정보를 google Spread sheet 연결 하자. 
+
+그다음에 아래 코드를 실행하면 작동하는 것을 확인할 수 있다. 
+
+
+Spread sheet 에 접근하는 메뉴얼은 아래 reference 을 참조하자. 
+
+[google spread sheet official guide](https://docs.gspread.org/en/latest/user-guide.html)
+
+
